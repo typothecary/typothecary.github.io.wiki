@@ -1,4 +1,4 @@
-# Welcome to the typothecary.github.io wiki!
+# Test wiki
 
 Tu ne quaesieris, scire nefas, quem mihi, quem tibi finem di dederint, Leuconoe, nec Babylonios temptaris numeros. ut melius, quidquid erit, pati. seu pluris hiemes seu tribuit Iuppiter ultimam, quae nunc oppositis debilitat pumicibus mare Tyrrhenum. Sapias, vina liques et spatio brevi spem longam reseces. 
 
