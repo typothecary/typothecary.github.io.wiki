@@ -1,3 +1,5 @@
+Is the sidebar different on each page?
+
 II. Decrevit quondam senatus, ut L. Opimius consul videret, ne quid res publica detrimenti caperet;
 
 Decrevit quondam senatus, ut L. Opimius consul videret, ne quid res publica detrimenti caperet;
