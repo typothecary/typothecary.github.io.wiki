@@ -1,0 +1,1 @@
+If this were a private repo (which it's not), this page would be hidden. Only the published website [typothecary.github.io](https://typothecary.github.io) would be public.
