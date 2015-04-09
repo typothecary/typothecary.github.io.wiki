@@ -40,16 +40,23 @@ or something like this:
 
 ##Example 1
 
+Scroll to the top and click the links in the example toc. 
+
 ###Application
 
+_Latine docendi an pri, eum probo voluptatum argumentum cu. Vidit latine democritum at est. Nec luptatum expetenda te. Vocent aperiam concludaturque sea ea, nec labitur quaeque platonem ex._
 
 ##Example 2
 
 ###Some notes
-(without the anchor)
+(without the anchor - the link in the toc at the top of the page to this heading doesn't work)
+
+_Ferri gubergren constituam mel at, id movet utroque qui. Sumo simul ne eum, te eos fabellas delicata iudicabit. Eu sit detracto reprehendunt. Ex quo nostro eirmod consectetuer, has ea aliquid tincidunt intellegebat, veritus phaedrum te cum. Ex nobis perpetua pro._
 
 ##Example 3       
 
 <a name="someothernotes"></a>
 ###Some other notes
 (with the anchor)
+
+_Autem homero pro et, his appetere erroribus ad, detracto vivendum gubergren in est. Ea tota choro repudiandae pri. At nec aliquip volumus democritum, ea est mollis assentior neglegentur._
