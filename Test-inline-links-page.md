@@ -24,7 +24,7 @@ Jenkins and Webistrano are part of [The Foundation (link tbd)](#) toolset.
 * [**Jenkins documentation** at jenkins-ci.org](http://jenkins-ci.org/)
 
 
-##Application Links
+##<a name="applicationlinks">Application Links</a>
 
 We have several ci servers:
 * ```ci.nature.com``` (or) ```build.nature.com``` – shared Hudson server used by multiple teams. Tullio Coppotelli is the administrator. 
@@ -130,19 +130,19 @@ These should return ```200 OK```
 </table>    
  
 
-##Jenkins Dependencies
+##<a name="jenkinsdependencies">Jenkins Dependencies</a>
 
 The Java deployment pipeline depends on this application. 
 
-##Jenkins Troubleshooting
+##<a name="jenkinstroubleshooting">Jenkins Troubleshooting</a>
 
 Most issues are related to **insufficient disk space** on the server. 
 
-### Sanity check
+### <a name="jenkinssanitycheck">Jenkins Sanity check</a>
 
 Check if jobs queue is not suspiciously big.
 
-###Jenkins changes, maintenance and outages
+###<a name="jenkinschanges">Jenkins changes, maintenance and outages</a>
 
 Hudson/Jenkins is managed via *Manage Hudson/Manage Jenkins* menu option.
 
