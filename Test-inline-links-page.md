@@ -4,7 +4,7 @@
 * [Jenkins Deployment](#jenkinsdeployment)
 * [Jenkins Configuration and licensing](#jenkinsconfig)
 * [Jenkins Architecture](#jenkinsarchitecture)
-* [Jenkins monitoring](#jenkinsmonitoring)
+* [Jenkins Monitoring](#jenkinsmonitoring)
 * [Jenkins Dependencies](#jenkinsdependencies)
 * [Jenkins Troubleshooting](#jenkinstroubleshooting)
 
@@ -149,8 +149,8 @@ Hudson/Jenkins is managed via *Manage Hudson/Manage Jenkins* menu option.
 Before restarting Hudson/Jenkins, do *Prepare for Shutdown* from *Manage Hudson/Manage Jenkins* menu.
 
 ---
-<a name="why2"></a>
-###Why two names?
+
+###<a name="why2">Why two names?</a>
 
 Hudson was an open source project that was bought by Oracle Corporation. Disagreements arose. See [Hudson-Jenkins split](http://en.wikipedia.org/wiki/Hudson_(software)#Hudson.E2.80.93Jenkins_Split)
 
