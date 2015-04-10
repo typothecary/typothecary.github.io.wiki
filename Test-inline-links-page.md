@@ -3,6 +3,10 @@
 * [Link to single word heading "Beta"](#beta)
 * [Link to first word "Delta" in multi-word heading "Delta Gamma Epsilon"](#delta)
 
+##What is this?
+
+This was a trial to see if the wiki would automatically link to the FIRST word in a multi-word heading. But it doesn't work. Rats, 
+
 ##Alpha
 
 We know a single word heading works but installed one anyway just for fun
