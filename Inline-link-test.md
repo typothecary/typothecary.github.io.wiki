@@ -1,11 +1,13 @@
 ##Contents
 
 * [Link to single word heading "Beta"](#beta)
-* [Link to first word "Delta" in multi-word heading "Delta Gamma Epsilon"](#delta)
+* :no_entry: [Link to first word "Delta" in multi-word heading "Delta Gamma Epsilon"](#delta)
 
 ##What is this?
 
-This was a trial to see if the wiki would automatically link to the FIRST word in a multi-word heading. But it doesn't work. Rats, 
+This was a trial to see if the wiki would automatically link to the FIRST word in a multi-word heading. But it doesn't work. Rats. The [Beta](#beta) link is fine (github wiki auto-generates it), but the :no_entry: [Delta](#delta) anchor doesn't exist, so the link doesn't work. 
+
+See [How to create a table of contents](https://github.com/typothecary/typothecary.github.io/wiki/How-to-create-a-table-of-contents-in-a-github-wiki-page).
 
 ##Alpha
 
