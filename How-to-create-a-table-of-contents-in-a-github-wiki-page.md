@@ -1,4 +1,10 @@
-##Example table of contents
+## Example using `[[_TOC_]]`
+
+[[_TOC_]]
+
+The `[[_TOC_]]` ide acomes from the [Gollum wiki](https://github.com/gollum/gollum/wiki) which is, apparently, the engine that powers the github wiki. 
+
+##Example manual table of contents
 * [Application](#application) -- single word heading works without an anchor
 * [Some notes](#somenotes) -- two word heading without an explicit anchor, doesn't work
 * [Some other notes](#someothernotes) -- with an explicit anchor does work
