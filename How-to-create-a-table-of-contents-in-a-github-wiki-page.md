@@ -35,7 +35,7 @@ What you have to do in that case is embed an old fashioned anchor above or aroun
             <a name="someothernotes" />
              ###Some other notes
 
-or something like this (if you use this method, the heading will turn blue like a link):
+or something like this (alternative method' more typing but it won't be easily separated from its text):
 
             ###<a name="someothernotes">Some other notes</a>            
 
@@ -60,7 +60,7 @@ _Ferri gubergren constituam mel at, id movet utroque qui. Sumo simul ne eum, te 
 ###Some other notes
 (with the anchor above)
 
-###<a name="someothernotes2">Some other notes 2</a>
+###<a name="someothernotes2">Some other notes</a>
 (with the anchor wrapping the text)
 
 _Autem homero pro et, his appetere erroribus ad, detracto vivendum gubergren in est. Ea tota choro repudiandae pri. At nec aliquip volumus democritum, ea est mollis assentior neglegentur._
