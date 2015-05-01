@@ -2,6 +2,7 @@
 * [Application](#application) -- single word heading works without an anchor
 * [Some notes](#somenotes) -- two word heading without an explicit anchor, doesn't work
 * [Some other notes](#someothernotes) -- with an explicit anchor does work
+* [Some other notes 2](#someothernotes2) -- with an explicit anchor does work, alternative method 
 
 ##You have to hand-code it
 
@@ -31,10 +32,10 @@ will link to a properly-styled heading such as this:
 
 What you have to do in that case is embed an old fashioned anchor above or around the heading:
            
-            <a name="someothernotes"></a>
+            <a name="someothernotes" />
              ###Some other notes
 
-or something like this: 
+or something like this (if you use this method, the heading will turn blue like a link):
 
             ###<a name="someothernotes">Some other notes</a>            
 
@@ -55,8 +56,11 @@ _Ferri gubergren constituam mel at, id movet utroque qui. Sumo simul ne eum, te 
 
 ##Example 3       
 
-<a name="someothernotes"></a>
+<a name="someothernotes" />
 ###Some other notes
-(with the anchor)
+(with the anchor above)
+
+###<a name="someothernotes2">Some other notes 2</a>
+(with the anchor wrapping the text)
 
 _Autem homero pro et, his appetere erroribus ad, detracto vivendum gubergren in est. Ea tota choro repudiandae pri. At nec aliquip volumus democritum, ea est mollis assentior neglegentur._
