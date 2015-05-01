@@ -6,7 +6,7 @@
 
 [[_TOC_]]
 
-The `[[_TOC_]]` idea acomes from the [Gollum wiki](https://github.com/gollum/gollum/wiki) which is, apparently, the engine that powers the github wiki. But it doesn't seem to be enabled. 
+The `[[_TOC_]]` idea comes from the [Gollum wiki documentation](https://github.com/gollum/gollum/wiki) which is, apparently, the engine that powers the github wiki. But it doesn't seem to be enabled. 
 
 ##Example manual table of contents
 * [Application](#application) -- single word heading works without an anchor
