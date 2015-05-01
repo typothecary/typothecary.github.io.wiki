@@ -1,3 +1,7 @@
+## Example using :universal_toc 
+
+:universal_toc
+
 ## Example using `[[_TOC_]]`
 
 [[_TOC_]]
