@@ -6,7 +6,7 @@
 
 [[_TOC_]]
 
-The `[[_TOC_]]` idea comes from the [Gollum wiki documentation](https://github.com/gollum/gollum/wiki) which is, apparently, the engine that powers the github wiki. But it doesn't seem to be enabled. 
+The `[[_TOC_]]` idea comes from the [Gollum wiki documentation](https://github.com/gollum/gollum/wiki) which is, apparently, the engine that powers the github wiki. But it doesn't seem to be enabled for Markdown. Someone on stackoverflow says it does work for Mediawiki syntax.
 
 ## Script solution 
 
