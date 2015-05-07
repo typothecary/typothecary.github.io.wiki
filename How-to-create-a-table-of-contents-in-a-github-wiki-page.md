@@ -8,6 +8,14 @@
 
 The `[[_TOC_]]` idea comes from the [Gollum wiki documentation](https://github.com/gollum/gollum/wiki) which is, apparently, the engine that powers the github wiki. But it doesn't seem to be enabled. 
 
+## Script solution 
+
+* [A GitHub README table of contents Service](http://brettterpstra.com/2014/07/01/github-toc-service/)
+"...a script that works from the command line or as a Service. You can pipe Markdown to it, run it on a file, or select it and change it in place with the Service. You just put a [toc] tag in your document where you want the Table of Contents to go, and then run it. Any headers found after the point where the tag is will be indexed and linked using GitHub-style IDs (dashes, lowercase, no other punctuation)."
+
+* This might also be a solution: https://greasyfork.org/en/scripts/5541-github-toc/code
+
+# Doing it manually
 ##Example manual table of contents
 * [Application](#application) -- single word heading works without an anchor
 * [Some notes](#somenotes) -- two word heading without an explicit anchor, doesn't work
