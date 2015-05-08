@@ -37,11 +37,15 @@ will link to a properly-styled heading such as this:
 
              ###Application
 
-:warning: The link iteself must be all lowercase, and you have to add dashes between words for multiple-word headings. Apparently this is perfectly obvious once you know how. It's certainly [not in the documentation anywhere](https://help.github.com/articles/adding-links-to-wikis/). 
+:warning: The link iteself must be all lowercase, and you have to add dashes between words for multiple-word headings. Apparently this is perfectly obvious once you know how. 
 
             [Some notes](#some-notes)
 
              ###Some notes     
+
+### The bit that I completely didn't get
+
+When you're viewing a page (but not when you're editing it), a link icon appears when you hover over any heading. (In Windows, you can right-click the link and copy the link location). And that, apparently, is how people know to add the dashes to the inline tocs, because it's certainly [not in the documentation anywhere](https://help.github.com/articles/adding-links-to-wikis/). 
 
 ##Example 1
 
