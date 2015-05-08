@@ -12,9 +12,11 @@ The `[[_TOC_]]` idea comes from the [Gollum wiki documentation](https://github.c
 * This might also be a solution: https://greasyfork.org/en/scripts/5541-github-toc/code
 
 # Doing it manually
+
 ##Example manual table of contents
+
 * [Application](#application) -- single word heading works without an anchor
-* [Some notes](#somenotes) -- multi-word heading with dash added between the words
+* [Some notes](#some-notes) -- multi-word heading with dash added between the words
 
 ##You have to hand-code it
 
