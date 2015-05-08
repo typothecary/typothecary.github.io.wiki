@@ -43,7 +43,7 @@ will link to a properly-styled heading such as this:
 
 ##Example 1
 
-Scroll to the top and click the links in the example toc. 
+[Jump to the example toc](example-manual-table-of-contents) and click the links to see it in action.
 
 ###Application
 
@@ -52,7 +52,8 @@ _Latine docendi an pri, eum probo voluptatum argumentum cu. Vidit latine democri
 ##Example 2
 
 ###Some notes
-(without the anchor - the link in the toc at the top of the page to this heading doesn't work)
+
+Example of a heading with multiple words. 
 
 _Ferri gubergren constituam mel at, id movet utroque qui. Sumo simul ne eum, te eos fabellas delicata iudicabit. Eu sit detracto reprehendunt. Ex quo nostro eirmod consectetuer, has ea aliquid tincidunt intellegebat, veritus phaedrum te cum. Ex nobis perpetua pro._
 
