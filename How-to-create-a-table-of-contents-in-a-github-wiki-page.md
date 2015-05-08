@@ -20,32 +20,28 @@ The `[[_TOC_]]` idea comes from the [Gollum wiki documentation](https://github.c
 
 ##You have to hand-code it
 
-I guess documentation in markdown is never meant to exceed a single panel because there doesn't seem to be an automatic way to build an inline table of contents. You have to write it out by hand. Which to me is stupid and a step backwards (why should a human being have to do something that a machine can do quicker and easier? but hey, that's just me). 
+I guess documentation in markdown is never meant to exceed a single panel because there doesn't seem to be an automatic way to build an inline table of contents. You have to write it out by hand. Which to me is stupid and a step backwards (why should a human being have to do something that a machine can do quicker and easier? but hey, what do I know?). 
 
-Here is the markdown for the example table of contents above: 
+Here is the markdown for the example table of contents above. Note the links are all lowercase, and if there is more than one word in the heading you have to add a dash between the words.  
 
               *  [Application](#application)
               *  [Some notes](#some-notes)
 
 #### How it manages inline links
 
-* The github wiki will generate an automatic anchor for single word headings. So, for example, a link built like this 
-
-            [Application](#application)
-
-will link to a properly-styled heading such as this: 
+The github wiki generates an automatic anchor for headings. You need to use properly-styled headings such as this: 
 
              ###Application
 
-:warning: The link iteself must be all lowercase, and you have to add dashes between words for multiple-word headings. Apparently this is perfectly obvious once you know how. 
-
-            [Some notes](#some-notes)
-
              ###Some notes     
 
-### The bit that I completely didn't get
+It won't work if you only add formatting to a heading, like this:
 
-When you're viewing a page (but not when you're editing it), a link icon appears when you hover over any heading. (In Windows, you can right-click the link and copy the link location). And that, apparently, is how people know to add the dashes to the inline tocs, because it's certainly [not in the documentation anywhere](https://help.github.com/articles/adding-links-to-wikis/). 
+             *Application*
+
+###### The bit that I completely didn't get until a smug developer pointed it out
+
+When you're *viewing* a page (but not when you're _editing or previewing_), a link icon appears when you hover over any heading. (In Windows, you can right-click the link and copy the link location). And that, apparently, is how people know to add the dashes to the inline tocs, because it's certainly [not in the documentation anywhere](https://help.github.com/articles/adding-links-to-wikis/). 
 
 ##Example 1
 
