@@ -1,7 +1,3 @@
-## Example using :universal_toc 
-
-:universal_toc
-
 ## Example using `[[_TOC_]]`
 
 [[_TOC_]]
@@ -18,9 +14,7 @@ The `[[_TOC_]]` idea comes from the [Gollum wiki documentation](https://github.c
 # Doing it manually
 ##Example manual table of contents
 * [Application](#application) -- single word heading works without an anchor
-* [Some notes](#somenotes) -- two word heading without an explicit anchor, doesn't work
-* [Some other notes](#someothernotes) -- with an explicit anchor does work
-* [Some other notes 2](#someothernotes2) -- with an explicit anchor does work, alternative method 
+* [Some notes](#somenotes) -- multi-word heading with dash added between the words
 
 ##You have to hand-code it
 
@@ -29,8 +23,7 @@ I guess documentation in markdown is never meant to exceed a single panel becaus
 Here is the markdown for the example table of contents above: 
 
               *  [Application](#application)
-              *  [Some notes](#somenotes)
-              *  [Some other notes](#someothernotes)
+              *  [Some notes](#some-notes)
 
 #### How it manages inline links
 
@@ -42,20 +35,11 @@ will link to a properly-styled heading such as this:
 
              ###Application
 
-:warning: The wiki renderer will not generate an automatic anchor for headings comprised of multiple words. So this will NOT work: 
+:warning: The link iteself must be all lowercase, and you have to add dashes between words for multiple-word headings. Apparently this is perfectly obvious once you know how. It's certainly [not in the documentation anywhere](https://help.github.com/articles/adding-links-to-wikis/). 
 
-            [Some notes](#somenotes)
+            [Some notes](#some-notes)
 
-             ###Some notes
-
-What you have to do in that case is embed an old fashioned anchor above or around the heading:
-           
-            <a name="someothernotes" />
-             ###Some other notes
-
-or something like this (alternative method' more typing but it won't be easily separated from its text):
-
-            ###<a name="someothernotes">Some other notes</a>            
+             ###Some notes     
 
 ##Example 1
 
@@ -71,14 +55,5 @@ _Latine docendi an pri, eum probo voluptatum argumentum cu. Vidit latine democri
 (without the anchor - the link in the toc at the top of the page to this heading doesn't work)
 
 _Ferri gubergren constituam mel at, id movet utroque qui. Sumo simul ne eum, te eos fabellas delicata iudicabit. Eu sit detracto reprehendunt. Ex quo nostro eirmod consectetuer, has ea aliquid tincidunt intellegebat, veritus phaedrum te cum. Ex nobis perpetua pro._
-
-##Example 3       
-
-<a name="someothernotes" />
-###Some other notes
-(with the anchor above)
-
-###<a name="someothernotes2">Some other notes</a>
-(with the anchor wrapping the text)
 
 _Autem homero pro et, his appetere erroribus ad, detracto vivendum gubergren in est. Ea tota choro repudiandae pri. At nec aliquip volumus democritum, ea est mollis assentior neglegentur._
