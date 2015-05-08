@@ -45,7 +45,7 @@ will link to a properly-styled heading such as this:
 
 ##Example 1
 
-[Jump to the example toc](example-manual-table-of-contents) and click the links to see it in action.
+[Jump to the example toc](#example-manual-table-of-contents) and click the links to see it in action.
 
 ###Application
 
